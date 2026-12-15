@@ -12,9 +12,9 @@ jobs:
       matrix:
         include:
           - os: ubuntu-latest
-            gradle-command: ./gradlew :desktop:packageDistributionForCurrentOS --no-daemon
+            gradle-command: ./gradlew :shared:desktopTest :desktop:packageDistributionForCurrentOS --no-daemon
           - os: windows-latest
-            gradle-command: .\gradlew.bat :desktop:packageDistributionForCurrentOS --no-daemon
+            gradle-command: .\gradlew.bat :shared:desktopTest :desktop:packageDistributionForCurrentOS --no-daemon
     runs-on: ${{ matrix.os }}
     steps:
       - uses: actions/checkout@v4
