@@ -19,6 +19,7 @@ compose.desktop {
     application {
         mainClass = "com.maheshtechnicals.sealplus.desktop.MainKt"
         nativeDistributions {
+            targetFormats(TargetFormat.Deb, TargetFormat.Msi)
             packageName = "SealPlus"
             packageVersion = currentVersion.name
             description = "Seal Plus cross-platform video downloader"
