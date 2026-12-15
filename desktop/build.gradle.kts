@@ -1,3 +1,5 @@
+import org.jetbrains.compose.desktop.application.dsl.TargetFormat
+
 plugins {
     alias(libs.plugins.compose.multiplatform)
     alias(libs.plugins.compose.compiler)
@@ -11,8 +13,8 @@ kotlin {
 dependencies {
     implementation(project(":shared"))
     implementation(compose.desktop.currentOs)
-    implementation(compose.material3)
-    implementation(compose.runtime)
+    implementation(libs.compose.multiplatform.material3)
+    implementation(libs.compose.multiplatform.runtime)
 }
 
 compose.desktop {
